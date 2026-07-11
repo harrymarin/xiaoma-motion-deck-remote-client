@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "xiaoma-motion-deck": {
+      "httpUrl": "https://mcp.framepony.cn/mcp",
+      "headers": {
+        "Authorization": "Bearer ${XIAOMA_HTTP_BEARER_TOKEN}"
+      },
+      "trust": false
+    }
+  }
+}

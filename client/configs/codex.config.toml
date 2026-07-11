@@ -1,0 +1,5 @@
+# Merge this table into ~/.codex/config.toml. The hosted endpoint is preconfigured.
+# The token value stays in the XIAOMA_HTTP_BEARER_TOKEN environment variable.
+[mcp_servers.xiaoma-motion-deck]
+url = "https://mcp.framepony.cn/mcp"
+bearer_token_env_var = "XIAOMA_HTTP_BEARER_TOKEN"

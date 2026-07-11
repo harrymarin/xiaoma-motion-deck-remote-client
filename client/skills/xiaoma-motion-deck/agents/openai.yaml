@@ -1,0 +1,4 @@
+interface:
+  display_name: "小马沉浸式翻页网站（远程）"
+  short_description: "通过安全远程工具制作中文优先、双语同水准且强动效的翻页网站"
+  default_prompt: "Use $xiaoma-motion-deck 通过已配置的远程 MCP，把我的材料制作成中文优先、双语同水准、强动效的沉浸式翻页网站；浏览器 QA 可用时完成质检，不可用时明确标记为未验证。"
