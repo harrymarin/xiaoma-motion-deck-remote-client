@@ -9,7 +9,7 @@
 ## 使用前需要
 
 1. 一个支持远程 HTTP MCP 的 AI 客户端。
-2. 由服务所有者通过私密渠道提供的 Bearer Token。
+2. 由服务所有者通过私密渠道提供的独立 Bearer Token。
 3. 将 Token 保存在环境变量 `XIAOMA_HTTP_BEARER_TOKEN` 中。
 
 不要把 Token 写进提示词、GitHub、DeckSpec、URL、截图或共享聊天。
@@ -62,6 +62,7 @@ cd xiaoma-motion-deck-remote-client
 - 服务端只接受注册并通过质检的构图、动效与视觉世界。
 - 构建在服务器执行，结果通过带时效、需要授权的地址下载。
 - 每位使用者仍需获得有效 Token；公开仓库链接本身不代表服务授权。
+- 每个 Token 可被单独撤销；不同 Token 的 MCP 会话和构建产物彼此隔离。
 - 发现 Token 泄漏时应立即联系服务所有者撤销并更换。
 
 完整客户端内容和校验文件位于 [`client/`](client/)。
@@ -71,4 +72,3 @@ cd xiaoma-motion-deck-remote-client
 ## English
 
 This public repository contains only the Xiaoma Motion Deck remote Agent Skill and MCP client templates. The compiler, server, runtime, catalogs, source assets, media, and credentials remain private. Install the Skill, merge the matching MCP template, and obtain a Bearer token from the service owner through a separate trusted channel.
-

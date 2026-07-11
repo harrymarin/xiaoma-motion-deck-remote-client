@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "xiaoma-motion-deck-remote-client",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "skillName": "xiaoma-motion-deck",
   "distribution": "remote-client-only",
   "requiresConfiguredRemoteMcp": true,

@@ -23,6 +23,7 @@ async function walk(directory) {
 }
 
 const manifest = JSON.parse(await readFile(join(clientRoot, "manifest.json"), "utf8"));
+assert.equal(manifest.version, "0.7.2");
 assert.equal(manifest.distribution, "remote-client-only");
 assert.equal(manifest.endpoint, endpoint);
 assert.equal(manifest.requiresConfiguredRemoteMcp, true);
@@ -76,4 +77,3 @@ console.log(JSON.stringify({
   credentialIncluded: false,
   serverSourceIncluded: false,
 }, null, 2));
-
